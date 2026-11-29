@@ -8,6 +8,9 @@
   --orange: #ff6a00;
   --red: #ff3030;
 }
+html {
+  scroll-behavior: smooth;
+}
 
 * {
   margin: 0;
